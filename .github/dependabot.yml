@@ -1,0 +1,11 @@
+# Keeps the SHA-pinned actions current: Dependabot updates the SHA and the
+# "# vX.Y.Z" comment beside it together. Covers action.yml at the root.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      github-actions:
+        patterns: ["*"]
